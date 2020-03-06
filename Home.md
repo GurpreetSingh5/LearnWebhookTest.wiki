@@ -1,3 +1,3 @@
 # Welcome to the LearnWebhookTest wiki!
 
-This is a repository setup to test github's webhooks integration with azure functions.
+This is a git repository setup to test github's webhooks integration with azure functions.
